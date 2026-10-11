@@ -57,4 +57,4 @@ Weeks 1–3 overlap with Relay. If time is tight during Relay's crunch (11–16 
 
 - [ ] All 8 problems done
 - [ ] The root README table lists each problem, its pattern and the time taken
-- [ ] CI badge; pushed with `/ship`
+- [ ] CI badge; pushed with `/push-to-gh`
