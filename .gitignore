@@ -4,3 +4,12 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 *.pyc
+
+.env
+.env.*
+!.env.example
+.omp/
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
