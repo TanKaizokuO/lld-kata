@@ -1,0 +1,48 @@
+[project]
+name = "lld-kata"
+version = "0.1.0"
+description = "Eight machine-coding (low-level design) problems in Python, each with tests and a trade-offs write-up"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9", "mypy>=1.14"]
+
+# Each problem is a self-contained package under problems/NN_name/src/.
+# The numeric directory names are not importable, so every src dir is put on the path explicitly.
+[tool.pytest.ini_options]
+testpaths = ["problems"]
+addopts = "--import-mode=importlib"
+pythonpath = [
+    "problems/01_rate_limiter/src",
+    "problems/02_cache/src",
+    "problems/03_kv_store/src",
+    "problems/04_splitwise/src",
+    "problems/05_parking_lot/src",
+    "problems/06_bookmyshow/src",
+    "problems/07_elevator/src",
+    "problems/08_snake_and_ladder/src",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = [
+    "problems/01_rate_limiter/src",
+    "problems/02_cache/src",
+    "problems/03_kv_store/src",
+    "problems/04_splitwise/src",
+    "problems/05_parking_lot/src",
+    "problems/06_bookmyshow/src",
+    "problems/07_elevator/src",
+    "problems/08_snake_and_ladder/src",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+files = ["problems"]
